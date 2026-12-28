@@ -4,7 +4,7 @@ let userClickedPattern = [];
 let level = 0;
 let started = false;
 
-$(document).on("keypress touchstart",function(){
+$(document).on("keypress click",function(){
     if(started === false){
 
         started = true;
