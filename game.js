@@ -7,8 +7,8 @@ let started = false;
 $(document).on("keypress click",function(){
     if(started === false){
 
-        started = true;
         nextSequence();  
+        started = true;
     }
 });
 
