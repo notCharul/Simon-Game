@@ -4,7 +4,7 @@ let userClickedPattern = [];
 let level = 0;
 let started = false;
 
-$(document).on("keypress click",function(){
+$(document).keypress(function(){
     if(started === false){
 
         nextSequence();  
